@@ -46,7 +46,7 @@ My portfolio reflects how I approach analysis and data pipelines in real work: d
 - **Data Engineering** ETL/ELT Pipelines, PySpark, dbt, Data Warehousing
 - **Analytics & Modeling:** Power BI, SSRS, SAP/ERP, Excel, Data Modeling (Kimball, Star Schema), Medallion Architecture
 - **Strategy & Operations:** Agile/Scrum, Creative Systems Thinking, Process Mapping, Workflow Automation
-- **Analytics Capabilities:** Data Cleansing, Data Validation, Data Quality, Data Governance, A/B Testing, EDA, Statistical Analysis, KPI Reporting, Dashboard Development, Requirements Gathering, Stakeholder Communication
+- **Analytics Capabilities:** Data Cleansing, Data Validation, Data Quality, Data Governance, Exploratory Data Analysis, Statistical Analysis, KPI Reporting, Dashboard Development, Requirements Gathering, Stakeholder Communication
 
 ## 🎯 Current Focus
 
@@ -59,7 +59,7 @@ My portfolio reflects how I approach analysis and data pipelines in real work: d
 
 <img width="100%" src="./assets/pulse-divider.svg" alt="Animated data pulse divider" />
 
-### Data is useful when people can **trust it**, **understand it** and **act on it**.
+### Data is useful when people can **trust it**, **understand it**, and **act on it**.
 
 
 </div>
